@@ -26,11 +26,13 @@ http://g1337LEETu-rotate:d1337LEETd@p.webshare.io:80
 ```
 ## How to set proxies
 ### To be added
-***
-Recommended Proxy Websites
+# Where to buy Proxies
+Recommended Proxy Websites:
 
 * [IpRoyal](https://iproyal.com/?r=128279): Premium Quality Proxies, Well-Known, Residental proxies do not have expire time.
 
 * [WebShare](https://www.webshare.io/?referral_code=2ghmowzxmc26): Fast & Affordable Proxy Servers, offers 10 free proxies (free proxies are not recommended).
 
 * [DataImpulse](https://dataimpulse.com/?aff=52800): HQ Proxies, $1/GB
+
+p.s: We recommend you to use private proxies that aren't shared with others.
