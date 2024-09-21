@@ -1,5 +1,17 @@
 # How to: Add New Accounts
+You can add new accounts to your MasterCryptoFarmBot using two methods:
+## 1. [Using Pyrogram Sessions](https://github.com/masterking32/MasterCryptoFarmBot/wiki/How-to%3A-Add-New-Accounts/#using-pyrogram-sessions---recommended--)
+This is the recommended method.
 
+Pros: More access on your account, modules will be able to join channels for tasks, change name if needed for tasks, etc...
+
+Cons: You need to get API_ID and API_HASH from [MyTelegram](https://my.telegram.org/), and there will be a session in your telegram account.
+## 2. [Using TgWebAppInitData](https://github.com/masterking32/MasterCryptoFarmBot/wiki/How-to%3A-Add-New-Accounts/#using-tgwebappinitdata)
+Pros: You don't need to get API_ID and API_HASH from My.Telegram.org, and there will be no session in your telegram account.
+
+Cons: You need to get WebAppInitData which could be hard for some users, no full control over your account.
+***
+# Using Pyrogram Sessions ~ [ **RECOMMENDED** ] ✅
 Navigate to your **MasterCryptoFarmBot** directory, then run `python add_account.py` on windows or `python3 add_account.py` on linux.
 
 Then you will have 3 options:
@@ -14,3 +26,36 @@ If you already have pyrogram `.session` files, you would have to import them aga
 This is needed to attach some important data like user_agent, proxy and activation status (should the account be used in modules?) to the session.
 ## 3. Exit
 Self-explanatory
+***
+# Using TgWebAppInitData
+There are several ways to obtain Telegram WebApplication Initial Data, which is used to authorize in bots using your telegram accounts.
+## 1. Using Telegram Desktop
+1. Open Telegram Desktop and head to Settings > Advanced > Experimental Settings > Enable **WebView Inspecting**.
+2. Open your desired bot's application (Hit Play / Launch Button), then open the developer tools (F12) and go to the **Console** tab.
+3. Paste the following code in the console and hit enter:
+```js
+copy(Telegram.WebApp.initData)
+```
+4. InitData is now copied to your clipboard.
+## 2. Using Android
+1. Open your desired bot's application (Hit Play / Launch Button).
+2. Once it's loaded, turn off your device's Wi-Fi and mobile data, then refresh the page. you can find refresh button in the top right corner of the screen.
+3. You should see a "Webpage not available" message, copy the URL that includes `#tgWebAppData`.
+## 3. Using Web.Telegram.Org
+1. Open [Telegram Web](https://web.telegram.org/) and head to your desired bot's application (Hit Play / Launch Button).
+2. Press F12 to open developer tools, then go to the **Console** tab.
+3. Paste the following code in the console and hit enter:
+```js
+copy(document.querySelector('iframe')?.src || 'No iframe found.');
+```
+4. InitData is now copied to your clipboard.
+
+### InitData Example:
+```
+https://major.glados.app/#tgWebAppData%3Dquery_id%3DREDACTED%26user%3D%7B%22id%22%3AREDACTED%2C%22first_name%22%3A%22REDACTED%22%2C%22last_name%22%3A%22%22%2C%22username%22%3A%22REDACTED%22%2C%22language_code%22%3A%22en%22%2C%22is_premium%22%3Atrue%2C%22allows_write_to_pm%22%3Atrue%7D%26auth_date%3DREDACTED%26hash%3DREDACTED%26tgWebAppVersion%3D7.8%26tgWebAppPlatform%3Dweba%26tgWebAppBotInline%3D1%26tgWebAppThemeParams%3D%7B%22bg_color%22%3A%22%23212121%22%2C%22text_color%22%3A%22%23ffffff%22%2C%22hint_color%22%3A%22%23aaaaaa%22%2C%22link_color%22%3A%22%238774e1%22%2C%22button_color%22%3A%22%238774e1%22%2C%22button_text_color%22%3A%22%23ffffff%22%2C%22secondary_bg_color%22%3A%22%230f0f0f%22%2C%22header_bg_color%22%3A%22%23212121%22%2C%22accent_text_color%22%3A%22%238774e1%22%2C%22section_bg_color%22%3A%22%23212121%22%2C%22section_header_text_color%22%3A%22%23aaaaaa%22%2C%22subtitle_text_color%22%3A%22%23aaaaaa%22%2C%22destructive_text_color%22%3A%22%23e53935%22%7D
+```
+OR - _(both will work)_
+```
+#tgWebAppData%3Dquery_id%3DREDACTED%26user%3D%7B%22id%22%3AREDACTED%2C%22first_name%22%3A%22REDACTED%22%2C%22last_name%22%3A%22%22%2C%22username%22%3A%22REDACTED%22%2C%22language_code%22%3A%22en%22%2C%22is_premium%22%3Atrue%2C%22allows_write_to_pm%22%3Atrue%7D%26auth_date%3DREDACTED%26hash%3DREDACTED%26tgWebAppVersion%3D7.8%26tgWebAppPlatform%3Dweba%26tgWebAppBotInline%3D1%26tgWebAppThemeParams%3D%7B%22bg_color%22%3A%22%23212121%22%2C%22text_color%22%3A%22%23ffffff%22%2C%22hint_color%22%3A%22%23aaaaaa%22%2C%22link_color%22%3A%22%238774e1%22%2C%22button_color%22%3A%22%238774e1%22%2C%22button_text_color%22%3A%22%23ffffff%22%2C%22secondary_bg_color%22%3A%22%230f0f0f%22%2C%22header_bg_color%22%3A%22%23212121%22%2C%22accent_text_color%22%3A%22%238774e1%22%2C%22section_bg_color%22%3A%22%23212121%22%2C%22section_header_text_color%22%3A%22%23aaaaaa%22%2C%22subtitle_text_color%22%3A%22%23aaaaaa%22%2C%22destructive_text_color%22%3A%22%23e53935%22%7D
+```
+so basically copy whole URL or just `#tgWebAppData` to the end.
