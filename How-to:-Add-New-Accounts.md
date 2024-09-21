@@ -12,6 +12,20 @@ Pros: You don't need to get API_ID and API_HASH from My.Telegram.org, and there 
 Cons: You need to get WebAppInitData which could be hard for some users, with no full control over your account.
 ***
 # Using Pyrogram Sessions ~ [ **RECOMMENDED** ] ✅
+
+### Setup Telegram API & Hash
+If the file `config.py` does not already exist, create a copy of `config.py.example` and rename it to `config.py`.
+
+Visit [my.telegram.org](https://my.telegram.org/) and log in with your Telegram account.
+
+Navigate to the "[API development tools](https://my.telegram.org/apps)" section.
+
+Create a new application and take note of your `api_id` and `api_hash`.
+
+Open your `config.py` file and add the `api_id` and `api_hash` values in their respective fields.
+
+***
+
 Navigate to your **MasterCryptoFarmBot** directory, then run `python add_account.py` on Windows or `python3 add_account.py` on Linux.
 
 Then you will have 3 options:
