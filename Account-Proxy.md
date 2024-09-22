@@ -1,18 +1,18 @@
-## Account Proxy
-You can set proxy for your accounts, allowing you to send request to bot servers with different IPs.
+## 🌐 Account Proxy
+You can set up proxies for your accounts, allowing requests to be sent to bot servers using different IP addresses.
 
-Pros:
-- If you got a lot of accounts, it's less obvious that you're running them in one place as the IP Addresses will be different
-- If you are getting rate limits, proxies can help you to avoid rate limits.
+### ✅ Pros
+- 📌 If you have multiple accounts, using proxies makes it less obvious that they're being operated from the same location, as each account will have a different IP address.
+- 🚀 Proxies can help avoid rate limits if you encounter them.
 
-Cons:
-- You need to pay for proxies.
-- If proxies are poor quality or shared too much, it might even increase chance of ban (especially if you don't have too many accounts)
+### ❌ Cons
+- 💰 Proxies come with an additional cost.
+- ⚠️ Low-quality or overused proxies can increase the risk of getting banned, especially if you have only a few accounts.
 
-Ideally if you have more than 10 accounts, it is recommended to don't use same IP, either get second server or good proxies.
+👉 Ideally, if you manage more than 10 accounts, it's recommended not to use the same IP. Consider getting a second server or reliable proxies.
 
-## Proxy Format / Structure
-The main format that you should follow is:
+## 🛠️ Proxy Format / Structure
+The standard format for proxies is as follows:
 ```
 protocol://user:pass@host:port
 ```
@@ -24,15 +24,23 @@ HTTP example:
 ```
 http://g1337LEETu-rotate:d1337LEETd@p.webshare.io:80
 ```
-## How to set proxies
-### To be added
-# Where to buy Proxies
-Recommended Proxy Websites:
 
-* [IpRoyal](https://iproyal.com/?r=128279): Premium Quality Proxies, Well-Known, Residental proxies do not have expire time.
+🔄 Other Examples:
+```
+https://10.10.10.10:1080
+http://Username:Password@8.8.8.8:1080
+```
 
-* [WebShare](https://www.webshare.io/?referral_code=2ghmowzxmc26): Fast & Affordable Proxy Servers, offers 10 free proxies (free proxies are not recommended).
+## 📋 How to Set Proxies
+You can add a proxy URL in the account settings for Modules (Web App Query or Pyrogram Accounts). You can find this option under Account Settings.
 
-* [DataImpulse](https://dataimpulse.com/?aff=52800): HQ Proxies, $1/GB
+![image](https://github.com/user-attachments/assets/83ecdbf1-dada-48fe-a535-e5248c1cd658)
 
-p.s: We recommend you to use private proxies that aren't shared with others.
+## 🌟 Where to Buy Proxies
+Recommended Proxy Providers:
+
+- [IpRoyal](https://iproyal.com/?r=128279): 🌐 Premium-quality proxies from a well-known provider. Their residential proxies do not have an expiration time.
+- [WebShare](https://www.webshare.io/?referral_code=2ghmowzxmc26): ⚡ Fast and affordable proxy servers, offering 10 free proxies (though we don't recommend using the free ones).
+- [DataImpulse](https://dataimpulse.com/?aff=52800): 🔝 High-quality proxies at $1/GB.
+
+**🔒 Note:** We highly recommend using private proxies that aren't shared with others.
