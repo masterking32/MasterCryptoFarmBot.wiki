@@ -24,7 +24,7 @@ This method ensures you’re getting the exact User-Agent that other Telegram bo
 <IMG src="https://github.com/user-attachments/assets/d765849c-1ed4-49e7-ad27-2cf770bcea9c" alt="User-Agent Details Screenshot">
 </details>
 
-### Method 2 🔄
+### 🔄 Method 2 (Not Recommended)
 Get commonly used User-Agents from websites like [useragents.me](https://www.useragents.me/#most-common-mobile-useragents).
 
 ## 🛠️ Examples
