@@ -26,7 +26,7 @@ Pyrogram is a Python client for the Telegram API. Pyrogram is like a Telegram cl
 
 ## How to Add New Accounts using Pyrogram Sessions
 
-1. First of all, you need to get Telegram `API_ID` and `API_HASH`, If you don't know how to get them read this article: [HowTo: Get Telegram API_ID & API_HASH](https://github.com/masterking32/MasterCryptoFarmBot/wiki/HowTo%3A-Get-Telegram-API_ID-&-API_HASH), Then you need to open your `config.py` file and replace default `API_ID` & `API_HASH` values with yours.
+1. First of all, you need to get Telegram `API_ID` and `API_HASH`, If you don't know how to get them to read this article: [HowTo: Get Telegram API_ID & API_HASH](https://github.com/masterking32/MasterCryptoFarmBot/wiki/HowTo%3A-Get-Telegram-API_ID-&-API_HASH), Then you need to open your `config.py` file and replace default `API_ID` & `API_HASH` values with yours.
 
 2. Navigate to your **MasterCryptoFarmBot** directory, then run `python add_account.py` on Windows or `python3 add_account.py` on Linux.
 
@@ -39,7 +39,7 @@ Then you will have 2 options:
 1. You will be asked to enter a session name. You can enter a valid (a-zA-Z0-9) session name of your choice or, to keep it simple, just enter your account's Telegram ID. **Session names will be stored locally and can be anything as long as they are not duplicated with another session name!**
 2. Enter the phone number with the country code, for example: `+12345678900` or `+989123456789`.
 3. At this point, [Pyrogram](https://pyrogram.org/) will be called and the rest will be handled by Pyrogram. You will have to enter the received code from Telegram and the 2FA password (if you've enabled 2FA).
-4. Upon successful registration, the application will notify you that the session was created successfully and provide basic info about the session, like userID, name, username, phone number, and session name.
+4. Upon successful registration, the application will notify you that the session was created successfully and provide basic info about the session, like user ID, name, username, phone number, and session name.
 
 ### 2. Import Existing Sessions
 
@@ -51,12 +51,13 @@ This is needed to attach some important data like user_agent, proxy, and activat
 
 # 2. 🌍 Using TgWebAppInitData
 
-In this wiki, to simplify things ill use "TgData" instead of "TgWebAppInitData".
+In this wiki, to simplify things I'll use "TgData" instead of "TgWebAppInitData".
 
 This method is used to add accounts to the MasterCryptoFarmBot for a specific module using the `TgData` of the Telegram Web Application. This method is useful when you don't want to use Pyrogram sessions or you don't have access to the phone number of the account you want to add.
 
 **🟡 This method is not recommended for users who want to use several accounts with different modules.**
-**🔴 You might need to periodically change TgData, as it includes a Time of generation, some apps might invalidate (and give error) if you are using old TgDataor use it as a Bot Detection factor to ban your accounts before listings.**
+
+**🔴 You might need to periodically change TgData, as it includes a Time of generation, some apps might invalidate (and give an error) if you are using old TgDataor use it as a Bot Detection factor to ban your accounts before listings.**
 
 **🟢 Pros:**
 
@@ -69,7 +70,7 @@ This method is used to add accounts to the MasterCryptoFarmBot for a specific mo
 
 - You need to get `TgData` which could be hard for some users.
 - You need to get `TgData` for each module you want to add the account to.
-- Hard to add if you have a lot of accounts and modules.
+- It's hard to add if you have a lot of accounts and modules.
 - No full control over your account.
 - You can't join channels for tasks.
 - You can't change names if needed for tasks.
@@ -82,13 +83,13 @@ First, you need to [Install A Module](https://github.com/masterking32/MasterCryp
 <IMG src="https://github.com/user-attachments/assets/3d2befc8-6e69-4400-b7f1-d93274f8a5f5" alt="Module Add Account">
 </details>
 
-Then click on **Add module account** button, fill the following fields:
+Then click on **Add module account** button, and fill in the following fields:
 - Session name: a unique name for your sessions, just shown to you and visible to modules themselves (not to bots like Blum)
 - Web App URL: The `TgData` that you obtained. [How To Obtain TgData](#how-to-obtain-tgdata-from-an-bot)
 - User Agent: [How to get UserAgent](https://github.com/masterking32/MasterCryptoFarmBot/wiki/Account-User%E2%80%90Agent)
 - Proxy: [Proxy guide](https://github.com/masterking32/MasterCryptoFarmBot/wiki/Account-Proxy)
 
-## How to obtain TgData from an Bot
+## How to obtain TgData from a Bot
 There are several ways to obtain Telegram WebApplication Initial Data, which is used to authorize bots using your Telegram accounts.
 
 ### 1. Using Telegram Desktop
