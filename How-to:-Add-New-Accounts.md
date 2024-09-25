@@ -85,7 +85,7 @@ First, you need to [Install A Module](https://github.com/masterking32/MasterCryp
 
 Then click on **Add module account** button, and fill in the following fields:
 - Session name: a unique name for your sessions, just shown to you and visible to modules themselves (not to bots like Blum)
-- Web App URL: The `TgData` that you obtained. [How To Obtain TgData](#how-to-obtain-tgdata-from-an-bot)
+- Web App URL: The `TgData` that you obtained. [How To Obtain TgData](#how-to-obtain-tgdata-from-a-bot)
 - User Agent: [How to get UserAgent](https://github.com/masterking32/MasterCryptoFarmBot/wiki/Account-User%E2%80%90Agent)
 - Proxy: [Proxy guide](https://github.com/masterking32/MasterCryptoFarmBot/wiki/Account-Proxy)
 
