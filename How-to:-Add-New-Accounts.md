@@ -26,7 +26,7 @@ Pyrogram is a Python client for the Telegram API. Pyrogram is like a Telegram cl
 
 ## How to Add New Accounts using Pyrogram Sessions
 
-1. First of all, you need to get Telegram `API_ID` and `API_HASH`. Read [HowTo: Get Telegram API_ID & API_HASH](https://github.com/masterking32/MasterCryptoFarmBot/wiki/HowTo%3A-Get-Telegram-API_ID-&-API_HASH).
+1. First of all, you need to get Telegram `API_ID` and `API_HASH`, If you don't know how to get them read this article: [HowTo: Get Telegram API_ID & API_HASH](https://github.com/masterking32/MasterCryptoFarmBot/wiki/HowTo%3A-Get-Telegram-API_ID-&-API_HASH), Then you need to open your `config.py` file and replace default `API_ID` & `API_HASH` values with yours.
 
 2. Navigate to your **MasterCryptoFarmBot** directory, then run `python add_account.py` on Windows or `python3 add_account.py` on Linux.
 
@@ -51,9 +51,12 @@ This is needed to attach some important data like user_agent, proxy, and activat
 
 # 2. 🌍 Using TgWebAppInitData
 
-This method is used to add accounts to the MasterCryptoFarmBot for a specific module using the `TgWebAppInitData` of the Telegram Web Application. This method is useful when you don't want to use Pyrogram sessions or you don't have access to the phone number of the account you want to add.
+In this wiki, to simplify things ill use "TgData" instead of "TgWebAppInitData".
+
+This method is used to add accounts to the MasterCryptoFarmBot for a specific module using the `TgData` of the Telegram Web Application. This method is useful when you don't want to use Pyrogram sessions or you don't have access to the phone number of the account you want to add.
 
 **🟡 This method is not recommended for users who want to use several accounts with different modules.**
+**🔴 You might need to periodically change TgData, as it includes a Time of generation, some apps might invalidate (and give error) if you are using old TgDataor use it as a Bot Detection factor to ban your accounts before listings.**
 
 **🟢 Pros:**
 
@@ -64,13 +67,28 @@ This method is used to add accounts to the MasterCryptoFarmBot for a specific mo
 
 **🔴 Cons:**
 
-- You need to get `WebAppInitData` which could be hard for some users.
-- You need to get `WebAppInitData` for each module you want to add the account to.
+- You need to get `TgData` which could be hard for some users.
+- You need to get `TgData` for each module you want to add the account to.
 - Hard to add if you have a lot of accounts and modules.
 - No full control over your account.
 - You can't join channels for tasks.
 - You can't change names if needed for tasks.
 
+## How to add accounts using TgData
+First, you need to [Install A Module](https://github.com/masterking32/MasterCryptoFarmBot/wiki/HowTo:-Install-Bot-Modules), Then go to your MasterCryptoFarm Dashboard, click on **Manage Bot Modules**, Click on the accounts icon as shown in the screenshot below:
+
+<details>
+<summary>📸 Screenshot</summary>
+<IMG src="https://github.com/user-attachments/assets/3d2befc8-6e69-4400-b7f1-d93274f8a5f5" alt="Module Add Account">
+</details>
+
+Then click on **Add module account** button, fill the following fields:
+- Session name: a unique name for your sessions, just shown to you and visible to modules themselves (not to bots like Blum)
+- Web App URL: The `TgData` that you obtained. [How To Obtain TgData](#how-to-obtain-tgdata-from-an-bot)
+- User Agent: [How to get UserAgent](https://github.com/masterking32/MasterCryptoFarmBot/wiki/Account-User%E2%80%90Agent)
+- Proxy: [Proxy guide](https://github.com/masterking32/MasterCryptoFarmBot/wiki/Account-Proxy)
+
+## How to obtain TgData from an Bot
 There are several ways to obtain Telegram WebApplication Initial Data, which is used to authorize bots using your Telegram accounts.
 
 ### 1. Using Telegram Desktop
@@ -83,13 +101,13 @@ There are several ways to obtain Telegram WebApplication Initial Data, which is 
    copy(Telegram.WebApp.initData);
    ```
 
-4. InitData is now copied to your clipboard.
+4. TgData is now copied to your clipboard.
 
 ### 2. Using Android
 
 1. Open your desired bot's application (Hit Play / Launch Button).
 2. Once it's loaded, turn off your device's Wi-Fi and mobile data, then refresh the page. You can find the refresh button in the top right corner of the screen.
-3. You should see a "Webpage not available" message. Copy the URL that includes `#tgWebAppData`.
+3. You should see a "Webpage not available" message. Copy the FULL URL that includes `#tgWebAppData`.
 
 ### 3. Using Web.Telegram.Org
 
@@ -101,7 +119,7 @@ There are several ways to obtain Telegram WebApplication Initial Data, which is 
    copy(document.querySelector("iframe")?.src || "No iframe found.");
    ```
 
-4. InitData is now copied to your clipboard.
+4. TgData is now copied to your clipboard.
 
 ### InitData Example:
 
