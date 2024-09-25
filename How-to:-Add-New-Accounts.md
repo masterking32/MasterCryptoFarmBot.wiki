@@ -1,6 +1,8 @@
 # How to: Add New Accounts
 
-You can add new accounts to your MasterCryptoFarmBot using two methods: [Using Pyrogram Sessions](https://github.com/masterking32/MasterCryptoFarmBot/wiki/How-to%3A-Add-New-Accounts#1-%F0%9F%A4%96-using-pyrogram-sessions) or [Using TgWebAppInitData or WebQuery for Modules](https://github.com/masterking32/MasterCryptoFarmBot/wiki/How-to%3A-Add-New-Accounts#2-%F0%9F%8C%8D-using-tgwebappinitdata).
+You can add new accounts to your MasterCryptoFarmBot using two methods:
+
+[Using Pyrogram Sessions](#1--using-pyrogram-sessions) or [Using TgWebAppInitData or WebQuery for Modules](#2--using-tgwebappinitdata).
 
 ---
 
