@@ -2,6 +2,8 @@
 
 A license key is a unique code based on your Telegram account. It is used to activate your MasterCryptoFarmBot.
 
+Your license key is attached to your modules.
+
 # 🚫 Is it safe to share my License Key?
 
 No, it is not safe to share your license key with anyone. It is unique to your account and should be kept private.
@@ -39,6 +41,8 @@ If you have any questions or need help, you can contact us on our [Telegram Chan
 # ❌ Can I use the bot without a license key?
 
 No, you cannot use the bot without a license key. A license key is required to activate your MasterCryptoFarmBot and access its features.
+
+**Note:** ✅ The license key is **FREE** ✅ You can obtain it by sending the `/license` command to the [MasterCryptoFarmBot_bot](https://t.me/MasterCryptoFarmBot_bot).
 
 # Can I use the license key on multiple devices? 💻
 
