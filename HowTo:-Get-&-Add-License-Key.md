@@ -8,7 +8,7 @@ No, it is not safe to share your license key with anyone. It is unique to your a
 
 # 🛠️ Is this project open source?
 
-Yes, the main project is open source and can be found on GitHub. However, the license key and some of the bot modules are not open source and are proprietary to MasterCryptoFarmBot.
+Yes, the main project is open-source and can be found on GitHub. However, the license key and some of the bot modules are not open source and are proprietary to MasterCryptoFarmBot.
 
 # 💸 Are bot modules free?
 
