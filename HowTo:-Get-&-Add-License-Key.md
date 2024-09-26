@@ -1,0 +1,1 @@
+HowTo: Get & Add License Key
