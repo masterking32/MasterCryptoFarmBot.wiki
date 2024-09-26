@@ -4,7 +4,7 @@ MasterCryptoFarmBot is the main system that controls all other bots. It cannot b
 
 # 🤖 What is a Bot Module?
 
-A bot module is an integral part of the MasterCryptoFarmBot system. Each Telegram Air-drop requires a specific bot module to function. You can either develop a new bot module by following this guide: [HowTo: Developing a New Module](https://github.com/masterking32/MasterCryptoFarmBot/wiki/HowTo:-Developing-a-New-Module) or install an existing bot module from the list of available options. Each bot module comes with its own settings and features tailored for a specific Air-drop.
+A bot module is an internal part of the MasterCryptoFarmBot system. Each Telegram AirDrop bot requires a specific bot module to function. You can either develop a new bot module by following this guide: [HowTo: Developing a New Module](https://github.com/masterking32/MasterCryptoFarmBot/wiki/HowTo:-Developing-a-New-Module) or install an existing bot module from the list of available options. Each bot module comes with its own settings and features tailored for a specific Airdrop bot.
 
 # 🛠️ How to Install Bot Modules?
 
@@ -34,5 +34,5 @@ Once your MasterCryptoFarmBot is running and you have applied the license key, y
 9. Once the settings are saved, the bot module will be ready to use.
 10. Open the bot module settings again and click on the "Enable Bot" button to start the bot module.
 
-That's it! You have successfully installed a bot module on your MasterCryptoFarmBot. You can now use the bot module to play the Telegram Air-Drop Game.
+That's it! You have successfully installed a bot module on your MasterCryptoFarmBot. You can now use the module.
 Happy farming! 🌾
