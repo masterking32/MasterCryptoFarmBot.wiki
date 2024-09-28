@@ -261,3 +261,108 @@ If you have completed the installation and want to run the bot as a service, you
    ```bash
    sudo systemctl status mastercryptofarmbot
    ```
+
+# 📱 Android Installation
+
+If you want to install the MasterCryptoFarmBot on your Android device, You need to install the Termux app on your Android device. Termux is an Android terminal emulator and Linux environment app that works directly with no rooting or setup required.
+
+### Step 1: Install an Linux Environment on Android
+
+There is few ways to install Linux environment on Android, but the most popular way is to install Termux.
+
+#### Download and Install Termux
+
+There are two ways to install Termux on your Android device:
+
+1. **Google Play Store**:
+
+   - [**Download Termux from Google Play Store**](https://play.google.com/store/apps/details?id=com.termux)
+
+2. **F-Droid**:
+
+   - [**Download Termux from F-Droid**](https://f-droid.org/packages/com.termux/)
+
+3. **GitHub**:
+
+   - [**Download Termux from GitHub**](https://github.com/termux/termux-app/releases)
+
+for more information, visit the [**Termux website**](https://termux.com/).
+
+### Step 2: Install Git and Nano
+
+1. **Update the package list**:
+
+   ```bash
+   pkg update
+   pkg upgrade -y
+   ```
+
+2. **Install Git and Nano**:
+
+   ```bash
+    pkg install git nano -y
+   ```
+
+### Step 3: Clone the Repository
+
+1. **Clone the repository**:
+
+   ```bash
+   git clone https://github.com/masterking32/MasterCryptoFarmBot
+   ```
+
+2. **Navigate to the cloned repository**:
+
+   ```bash
+   cd MasterCryptoFarmBot
+   ```
+
+### Step 4: Create a Configuration File
+
+1. **Create a new configuration file**:
+
+   ```bash
+   cp config.py.sample config.py
+   ```
+
+2. **Edit the configuration file**:
+
+   ```bash
+    nano config.py
+   ```
+
+3. Modify the configuration according to your needs:
+
+   - 🟡 [**MasterCryptoFarmBot Configuration Guide**](https://github.com/masterking32/MasterCryptoFarmBot/wiki/Configuration-File)
+   - To save the file, press `Ctrl + O` and then press `Enter`. To exit the editor, press `Ctrl + X`.
+
+### Step 5: Install Python and Required Packages
+
+We provide a script called `start_android.sh` to automate the installation of Python and the required packages. The installation guide will explain how to use this script. If your operating system is not supported by this script, you can manually install Python and the required packages.
+
+This script functions as an **installer**, **restarter**, and **updater** for MasterCryptoFarmBot. It will install all necessary packages and start the bot. If you opt not to use this script, you will need to manually install the required packages and use an alternative method to restart the bot.
+
+#### Automated Installation
+
+1. **Provide execution permission to the script**:
+
+   ```bash
+   chmod +x start_android.sh
+   ```
+
+2. **Run the script**:
+
+   ```bash
+    ./start_android.sh
+   ```
+
+After running the script for the first time, it will start installing Python and the required packages, then it will start the bot.
+
+🎉 **Congratulations! You have successfully installed the MasterCryptoFarmBot on Android.**
+
+Check the following links to learn more about the MasterCryptoFarmBot:
+
+- 🟢 [**HowTo: Access the Control Panel**](https://github.com/masterking32/MasterCryptoFarmBot/wiki/HowTo:-Access-the-Control-Panel)
+- 🟢 [**HowTo: Get a Free License & Add License Key**](https://github.com/masterking32/MasterCryptoFarmBot/wiki/HowTo:-Get-&-Add-License-Key)
+- 🟢 [**How to: Add New Accounts**](https://github.com/masterking32/MasterCryptoFarmBot/wiki/How-to:-Add-New-Accounts)
+- 🟢 [**HowTo: Install Bot Modules**](https://github.com/masterking32/MasterCryptoFarmBot/wiki/HowTo:-Install-Bot-Modules)
