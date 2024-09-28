@@ -171,3 +171,93 @@ Check the following links to learn more about the MasterCryptoFarmBot:
 - 🟢 [**HowTo: Get a Free License & Add License Key**](https://github.com/masterking32/MasterCryptoFarmBot/wiki/HowTo:-Get-&-Add-License-Key)
 - 🟢 [**How to: Add New Accounts**](https://github.com/masterking32/MasterCryptoFarmBot/wiki/How-to:-Add-New-Accounts)
 - 🟢 [**HowTo: Install Bot Modules**](https://github.com/masterking32/MasterCryptoFarmBot/wiki/HowTo:-Install-Bot-Modules)
+
+### Step 5: Run as a Service
+
+If you have completed the installation and want to run the bot as a service, you can create a systemd service.
+
+1. **Create a new service file**:
+
+   ```bash
+   sudo nano /etc/systemd/system/mastercryptofarmbot.service
+   ```
+
+2. **Add the following content**:
+
+   ```bash
+    [Unit]
+    Description=MasterCryptoFarmBot Service
+    Documentation=https://github.com/masterking32/MasterCryptoFarmBot
+    After=network.target
+
+    [Service]
+    User=your_username
+    WorkingDirectory=/path/to/MasterCryptoFarmBot
+    ExecStart=/path/to/MasterCryptoFarmBot/start_linux.sh
+    Restart=always
+    RestartSec=3
+    KillSignal=SIGQUIT
+
+    [Install]
+    WantedBy=multi-user.target
+   ```
+
+   - Replace `your_username` with your Linux username.
+   - Replace `/path/to/MasterCryptoFarmBot` with the path to the MasterCryptoFarmBot directory.
+   - Save the file by pressing `Ctrl + O` and then press `Enter`. Exit the editor by pressing `Ctrl + X`.
+
+3. **Reload the systemd manager configuration**:
+
+   - Ubuntu/Debian:
+
+   ```bash
+   sudo systemctl daemon-reload
+   ```
+
+   - Red Hat/CentOS/AlmaLinux:
+
+   ```bash
+   sudo systemctl daemon-reload
+   ```
+
+4. **Start the service**:
+
+   - Ubuntu/Debian:
+
+   ```bash
+   sudo systemctl start mastercryptofarmbot
+   ```
+
+   - Red Hat/CentOS/AlmaLinux:
+
+   ```bash
+       sudo systemctl start mastercryptofarmbot
+   ```
+
+5. **Enable the service to start on boot**:
+
+   - Ubuntu/Debian:
+
+   ```bash
+   sudo systemctl enable mastercryptofarmbot
+   ```
+
+   - Red Hat/CentOS/AlmaLinux:
+
+   ```bash
+   sudo systemctl enable mastercryptofarmbot
+   ```
+
+6. **Check the service status**:
+
+   - Ubuntu/Debian:
+
+   ```bash
+   sudo systemctl status mastercryptofarmbot
+   ```
+
+   - Red Hat/CentOS/AlmaLinux:
+
+   ```bash
+   sudo systemctl status mastercryptofarmbot
+   ```
