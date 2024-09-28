@@ -1,0 +1,1 @@
+HowTo: Change Configuration of Bot Module
