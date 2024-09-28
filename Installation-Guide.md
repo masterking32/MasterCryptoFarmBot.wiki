@@ -286,7 +286,7 @@ There are two ways to install Termux on your Android device:
 
    - [**Download Termux from GitHub**](https://github.com/termux/termux-app/releases)
 
-for more information, visit the [**Termux website**](https://termux.com/).
+for more information, visit the [**Termux website**](https://termux.dev/en/).
 
 ### Step 2: Install Git and Nano
 
