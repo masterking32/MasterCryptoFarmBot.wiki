@@ -8,10 +8,10 @@ This software provides a web interface that allows you to install and manage mul
 
 You can install the MasterCryptoFarmBot on Linux, Windows, Android, and macOS.
 
-1. [💻 Windows Installation](#💻-windows-installation)
-2. [🐧 Linux Installation](#🐧-linux-installation)
-3. [📱 Android Installation](#📱-android-installation)
-4. [🍎 macOS Installation](#🍎-macos-installation)
+1. [💻 Windows Installation](#-windows-installation)
+2. [🐧 Linux Installation](#-linux-installation)
+3. [📱 Android Installation](#-android-installation)
+4. [🍎 macOS Installation](#-macos-installation)
 
 # 💻 Windows Installation
 
