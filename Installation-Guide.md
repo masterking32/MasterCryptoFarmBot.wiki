@@ -149,13 +149,7 @@ This script functions as an **installer**, **restarter**, and **updater** for Ma
 
 #### Automated Installation
 
-1. **Provide execution permission to the script**:
-
-   ```bash
-   chmod +x start_linux.sh
-   ```
-
-2. **Run the script**:
+1. **Run the script**:
 
    ```bash
    ./start_linux.sh
