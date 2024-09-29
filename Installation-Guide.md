@@ -338,16 +338,10 @@ This script functions as an **installer**, **restarter**, and **updater** for Ma
 
 #### Automated Installation
 
-1. **Provide execution permission to the script**:
+1. **Run the script**:
 
    ```bash
-   chmod +x start_android.sh
-   ```
-
-2. **Run the script**:
-
-   ```bash
-   ./start_android.sh
+   ./start_linux.sh
    ```
 
 After running the script for the first time, it will start installing Python and the required packages, then it will start the bot.
