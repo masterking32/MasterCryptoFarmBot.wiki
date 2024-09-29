@@ -366,3 +366,9 @@ Check the following links to learn more about the MasterCryptoFarmBot:
 - 🟢 [**HowTo: Get a Free License & Add License Key**](https://github.com/masterking32/MasterCryptoFarmBot/wiki/HowTo:-Get-&-Add-License-Key)
 - 🟢 [**How to: Add New Accounts**](https://github.com/masterking32/MasterCryptoFarmBot/wiki/How-to:-Add-New-Accounts)
 - 🟢 [**HowTo: Install Bot Modules**](https://github.com/masterking32/MasterCryptoFarmBot/wiki/HowTo:-Install-Bot-Modules)
+
+# 🍎 macOS Installation
+
+To install the MasterCryptoFarmBot on macOS, follow these steps:
+
+You can run project on macOS using the same steps as Linux. You can follow the [Linux Installation Guide](#-linux-installation) to install the MasterCryptoFarmBot on macOS.
