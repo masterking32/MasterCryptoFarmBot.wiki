@@ -198,6 +198,7 @@ If you have completed the installation and want to run the bot as a service, you
 
    - Replace `your_username` with your Linux username.
    - Replace `/path/to/MasterCryptoFarmBot` with the path to the MasterCryptoFarmBot directory.
+   - You can get your current path using `pwd` command, by using `pwd` inside your MasterCryptoFarmBot directory.
    - Save the file by pressing `Ctrl + O` and then press `Enter`. Exit the editor by pressing `Ctrl + X`.
 
 3. **Reload the systemd manager configuration**:
