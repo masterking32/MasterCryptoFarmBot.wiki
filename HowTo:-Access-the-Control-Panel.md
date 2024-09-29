@@ -17,7 +17,7 @@ To access your dashboard, you need to [Install MCF](https://github.com/masterkin
 
 ## 💻 Accessing the Dashboard on Localhost
 
-🖥️ If you're running the bot on your own machine (like Windows or Termux), you can simply enter the given localhost URL (e.g., `http://127.0.0.1:3232`) in your preferred browser. This is the easiest way to access your dashboard.
+🖥️ If you're running the bot on your machine or a VPS with GUI, you can simply enter the given localhost URL (e.g., `http://127.0.0.1:3232`) in your preferred browser. This is the easiest way to access your dashboard.
 
 ## 🌐 Accessing the Dashboard Online
 
