@@ -11,34 +11,34 @@ To access your dashboard, you need to [Install MCF](https://github.com/masterkin
 
 ![image](https://github.com/user-attachments/assets/e2dfcc61-f096-4716-9bc8-b57c1ac222d9)
 
-Let me walk you through how to open the Web Panel in different situations. 📋
+📋 Let me walk you through how to open the Web Panel in different situations.
 
-We recommend you read our [Configuration File](https://github.com/masterking32/MasterCryptoFarmBot/wiki/Configuration-File) page before proceeding. 📑
+📑 We recommend you read our [Configuration File](https://github.com/masterking32/MasterCryptoFarmBot/wiki/Configuration-File) page before proceeding.
 
 ## 💻 Accessing the Dashboard on Localhost
 
-If you're running the bot on your own machine (like Windows or Termux), you can simply enter the given localhost URL (e.g., `http://127.0.0.1:3232`) in your preferred browser. This is the easiest way to access your dashboard. 🖥️
+🖥️ If you're running the bot on your own machine (like Windows or Termux), you can simply enter the given localhost URL (e.g., `http://127.0.0.1:3232`) in your preferred browser. This is the easiest way to access your dashboard.
 
 ## 🌐 Accessing the Dashboard Online
 
-We recommend you read our [Configuration File](https://github.com/masterking32/MasterCryptoFarmBot/wiki/Configuration-File) page before proceeding. 📑
+📑 We recommend you read our [Configuration File](https://github.com/masterking32/MasterCryptoFarmBot/wiki/Configuration-File) page before proceeding.
 
-If you're running the bot on your VPS and want to access it from your own machine or your phone, you need to edit the `config.py` file in your main MCF directory and change the `web_server`'s `host` value to `0.0.0.0` or your server's public IP address. 🌍
+🌍 If you're running the bot on your VPS and want to access it from your own machine or your phone, you need to edit the `config.py` file in your main MCF directory and change the `web_server`'s `host` value to `0.0.0.0` or your server's public IP address.
 
 A few things to consider:
 
 - ⚠️ With this method, your panel will be accessible to the public. Make sure you choose a strong password.
 - ⚠️ Ensure the chosen port is open in your firewall/router settings.
 
-You should then be able to open your web panel from other devices online. For example, if your VPS address is `69.420.13.37` and your port is `3232`, you can access your panel from any of your devices by visiting this address in your browser: `http://69.420.13.37:3232`. 🌐
+🌐 You should then be able to open your web panel from other devices online. For example, if your VPS address is `69.420.13.37` and your port is `3232`, you can access your panel from any of your devices by visiting this address in your browser: `http://69.420.13.37:3232`.
 
 ### 🔐 Admin Panel Password
 
-By default, the password is `admin`. You can change it from the control panel after logging in and navigating to the "Panel Settings" page. 🔒
+🔒 By default, the password is `admin`. You can change it from the control panel after logging in and navigating to the "Panel Settings" page.
 
 ### 📚 Additional Resources
 
-- For detailed installation instructions, visit our [Installation Guide](https://github.com/masterking32/MasterCryptoFarmBot/wiki/Installation-Guide). 🛠️
-- For configuration details, check out our [Configuration File](https://github.com/masterking32/MasterCryptoFarmBot/wiki/Configuration-File) page. ⚙️
+- 🛠️ For detailed installation instructions, visit our [Installation Guide](https://github.com/masterking32/MasterCryptoFarmBot/wiki/Installation-Guide).
+- ⚙️ For configuration details, check out our [Configuration File](https://github.com/masterking32/MasterCryptoFarmBot/wiki/Configuration-File) page.
 
 Happy farming! 🌾🚀
