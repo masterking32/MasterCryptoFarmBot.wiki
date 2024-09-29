@@ -231,7 +231,7 @@ If you have completed the installation and want to run the bot as a service, you
    - Red Hat/CentOS/AlmaLinux:
 
    ```bash
-       sudo systemctl start mastercryptofarmbot
+   sudo systemctl start mastercryptofarmbot
    ```
 
 5. **Enable the service to start on boot**:
@@ -300,7 +300,7 @@ for more information, visit the [**Termux website**](https://termux.dev/en/).
 2. **Install Git and Nano**:
 
    ```bash
-    pkg install git nano -y
+   pkg install git nano -y
    ```
 
 ### Step 3: Clone the Repository
@@ -328,7 +328,7 @@ for more information, visit the [**Termux website**](https://termux.dev/en/).
 2. **Edit the configuration file**:
 
    ```bash
-    nano config.py
+   nano config.py
    ```
 
 3. Modify the configuration according to your needs:
@@ -353,7 +353,7 @@ This script functions as an **installer**, **restarter**, and **updater** for Ma
 2. **Run the script**:
 
    ```bash
-    ./start_android.sh
+   ./start_android.sh
    ```
 
 After running the script for the first time, it will start installing Python and the required packages, then it will start the bot.
