@@ -30,7 +30,7 @@ A few things to consider:
 - ⚠️ With this method, your panel will be accessible to the public. Make sure you choose a strong password.
 - ⚠️ Ensure the chosen port is open in your firewall/router settings.
 
-You should then be able to open your web panel from other devices online. For example, if your VPS's address is `69.420.13.37` and your port is `3232`, you can access your panel from any of your devices by visiting this address in your browser: `http://69.420.13.37:3232`. 🌐
+You should then be able to open your web panel from other devices online. For example, if your VPS address is `69.420.13.37` and your port is `3232`, you can access your panel from any of your devices by visiting this address in your browser: `http://69.420.13.37:3232`. 🌐
 
 ### 🔐 Admin Panel Password
 
