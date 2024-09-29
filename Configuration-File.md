@@ -32,7 +32,7 @@ To create a configuration file, copy the `config.py.sample` file and rename it t
 - `auto_update_modules`: This setting enables or disables the automatic update feature for the modules. If set to `True`, the bot will automatically check for and download updates for the modules. If set to `False`, the bot will not check for updates for the modules.
 - `update_check_interval`: The interval in seconds at which the bot checks for updates. The default value is `3600` seconds (1 hour). You can change this value to check for updates more or less frequently.
 - `run_delay`: The delay in seconds before the bot starts running modules. The default value is `60` seconds. You can change this value to start the modules sooner or later after launching MasterCryptoFarm.
-- `display_module_logs_in_console`: This setting enables or disables displaying the module logs in the console. If set to `True`, the logs will be displayed in the console. If set to `False`, the logs will not be displayed in the console, but you can still view logs on modules section of WebPanel.
+- `display_module_logs_in_console`: This setting enables or disables displaying the module logs in the console. If set to `True`, the logs will be displayed in the console. If set to `False`, the logs will not be displayed in the console, but you can still view logs on the modules section of WebPanel.
 
 # 📓 Example Configuration File
 
@@ -62,8 +62,8 @@ You can check the [config.py.sample](https://github.com/masterking32/MasterCrypt
 
 To edit the configuration file, open the `config.py` file in a text editor. You can change the settings according to your requirements. After making the changes, save the file.
 
-- For Windows users, you can use Notepad or Notepad++ to edit the file.
-- For Linux users, you can use Nano or Vim to edit the file.
+- Windows users can use Notepad or Notepad++ to edit the file.
+- Linux users can use Nano or Vim to edit the file.
 
 # 🔄️ How to Apply the Configuration Changes
 
@@ -72,3 +72,102 @@ After editing the configuration file, you need to restart the bot for the change
 # 🔃 How to Reset the Configuration File
 
 If you want to reset the configuration file to its default settings, you can delete the `config.py` file and copy the `config.py.sample` file again. After copying the `config.py.sample` file, rename it to `config.py`.
+
+# 🛡️ Open Firewall Port
+
+If you are using a firewall, you need to open the port you set in the configuration file. For example, if you set the port to `54321`, you need to open port `54321` in your firewall settings.
+
+## 🪟 Windows:
+
+1. Open the Windows Defender Firewall settings.
+2. Click on "Advanced settings" on the left side.
+3. Click on "Inbound Rules" on the left side.
+4. Click on "New Rule" on the right side.
+5. Select "Port" and click "Next".
+6. Select "TCP" and enter the port number you set in the configuration file (e.g., `54321`).
+7. Click "Next" and select "Allow the connection".
+8. Click "Next" and select the network types you want to allow the connection on.
+9. Click "Next" and enter a name for the rule (e.g., `MasterCryptoFarmBot`).
+10. Click "Finish" to create the rule.
+
+For more detailed steps, refer to this [guide on how to open a port in Windows Firewall](https://www.softwaretestinghelp.com/how-to-open-ports/).
+
+## 🐧 Linux:
+
+First, determine which firewall you are using. The most common firewalls are UFW, Firewalld, and nftables. Check the firewall status to identify which one you are using.
+
+Add firewall rules if your firewall is enabled. If your firewall is disabled, you can skip this step.
+
+### 🛡️ UFW:
+
+1. Check the status of UFW:
+
+   ```bash
+   sudo ufw status
+   ```
+
+2. Allow the port:
+
+   ```bash
+   sudo ufw allow 54321
+   ```
+
+3. Check the status again:
+
+   ```bash
+   sudo ufw status
+   ```
+
+### 🛡️ Firewalld:
+
+1. Check the status of Firewalld:
+
+   ```bash
+   sudo firewall-cmd --state
+   ```
+
+2. Allow the port:
+
+   ```bash
+   sudo firewall-cmd --zone=public --add-port=54321/tcp --permanent
+   ```
+
+3. Reload the firewall:
+
+   ```bash
+   sudo firewall-cmd --reload
+   ```
+
+4. Check the status again:
+
+   ```bash
+   sudo firewall-cmd --list-all
+   ```
+
+### 🛡️ nftables:
+
+1. Check the status of nftables:
+
+   ```bash
+   sudo nft list ruleset
+   ```
+
+2. Allow the port:
+
+   ```bash
+   sudo nft add rule inet filter input tcp dport 54321 accept
+   ```
+
+3. Save the rules:
+
+   ```bash
+   sudo nft list ruleset > /etc/nftables.conf
+   ```
+
+4. Reload nftables:
+
+   ```bash
+   sudo systemctl reload nftables
+   ```
+
+For more detailed steps, refer to these guides on opening a port in [UFW](https://www.cyberciti.biz/faq/how-to-open-firewall-port-on-ubuntu-linux-12-04-14-04-lts/), [Firewalld](https://firewalld.org/documentation/howto/open-a-port-or-service.html), and [nftables](https://wiki.archlinux.org/title/nftables).
