@@ -19,15 +19,35 @@ To install the MasterCryptoFarmBot on Windows, follow these steps:
 
 ### Step 1: Install Python and Git
 
-1. Install [Python 3.x](https://www.python.org/downloads/).
+1.  Install [Python 3.x](https://www.python.org/downloads/).
 
-   - 🟠 During the installation, ensure you check the box labeled "**Add Python to PATH**".
-   - 🟡 If you forget to add Python to your Windows PATH during installation, you can do it manually afterward. [**How to add Python to Windows PATH?**](https://www.geeksforgeeks.org/how-to-add-python-to-windows-path/)
-   - 🟠 Also, check the box labeled "**Install pip**".
+    - 🟠 During the installation, ensure you check the box labeled "**Add Python to PATH**".
+    - 🟡 If you forget to add Python to your Windows PATH during installation, you can do it manually afterward. [**How to add Python to Windows PATH?**](https://www.geeksforgeeks.org/how-to-add-python-to-windows-path/)
+    - 🟠 Also, check the box labeled "**Install pip**".
 
-2. Install [Git](https://git-scm.com/download/win).
+2.  Install [Git](https://git-scm.com/download/win).
 
-   - 🔵 (Optional) For a graphical user interface (GUI) for Git on Windows, consider installing [TortoiseGit](https://tortoisegit.org/download/). This step is optional.
+    - 🔵 (Optional) For a graphical user interface (GUI) for Git on Windows, consider installing [TortoiseGit](https://tortoisegit.org/download/). This step is optional.
+    - 🟡 After installation, open a **Command Prompt** and type `git --version` to verify the installation. If the command returns a version number, Git has been successfully installed. Otherwise, you need to add Git to your Windows PATH.
+    - 🟠 During the installation, ensure you select the option "**Use Git from the Windows Command Prompt**".
+    - 🟡 If you forget to add Git to your Windows PATH during installation, you can do it manually afterward. [**How to add Git to Windows PATH?**](https://www.atlassian.com/git/tutorials/git-bash#install-git-bash-on-windows)
+
+    #### How to Add Git to Windows PATH Manually
+
+    1. **Open the Start Menu** and search for "Environment Variables".
+    2. **Select "Edit the system environment variables"**.
+    3. In the System Properties window, click on the **"Environment Variables"** button.
+    4. In the Environment Variables window, find the **"Path"** variable in the "System variables" section and select it.
+    5. Click on the **"Edit"** button.
+    6. In the Edit Environment Variable window, click on the **"New"** button and add the path to your Git `bin` and `cmd` directories. For example:
+
+    - `C:\Program Files\Git\bin`
+    - `C:\Program Files\Git\cmd`
+
+    7. Click **"OK"** to close all windows.
+    8. **Restart your Command Prompt** to apply the changes.
+
+    You have now successfully added Git to your Windows PATH.
 
 ### Step 2: Clone the Repository
 
