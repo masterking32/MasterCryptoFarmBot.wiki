@@ -30,7 +30,7 @@ Pyrogram is a Python client for the Telegram API. Pyrogram is like a Telegram cl
 
 2. Navigate to your **MasterCryptoFarmBot** directory, then run `python add_account.py` on Windows or `python3 add_account.py` on Linux.
 
-**🟡🗒️ Note:** After adding the account, you need to enable it in the control panel to use it in the modules. Make sure to add a [User-Agent](https://github.com/masterking32/MasterCryptoFarmBot/wiki/Account-User-Agent) to the account in the control panel before enabling it.
+**🟡🗒️ Note:** After adding the account, you need to enable it in the control panel to use it in the modules. Make sure to add a [User-Agent](https://github.com/masterking32/MasterCryptoFarmBot/wiki/Account-User%E2%80%90Agent) to the account in the control panel before enabling it.
 
 Then you will have 2 options:
 
