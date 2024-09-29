@@ -36,6 +36,10 @@ A few things to consider:
 
 🔒 By default, the password is `admin`. You can change it from the control panel after logging in and navigating to the "Panel Settings" page.
 
+## 🔏 Change Admin Panel Password
+
+🔑 To change your password, log in to your dashboard and navigate to the "Panel Settings" page. You can find the "Change Password" section there.
+
 ## 📚 Additional Resources
 
 - 🛠️ For detailed installation instructions, visit our [Installation Guide](https://github.com/masterking32/MasterCryptoFarmBot/wiki/Installation-Guide).
