@@ -32,7 +32,7 @@ A few things to consider:
 
 🌐 You should then be able to open your web panel from other devices online. For example, if your VPS address is `69.420.13.37` and your port is `3232`, you can access your panel from any of your devices by visiting this address in your browser: `http://69.420.13.37:3232`.
 
-### 🔐 Admin Panel Password
+## 🔐 Admin Panel Password
 
 🔒 By default, the password is `admin`. You can change it from the control panel after logging in and navigating to the "Panel Settings" page.
 
