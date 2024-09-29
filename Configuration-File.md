@@ -12,7 +12,7 @@ To create a configuration file, copy the `config.py.sample` file and rename it t
 
 `config.py` contains the following settings:
 
-- `web_server`: The settings for the web server, which is a dictionary containing the following keys:
+- `web_server`: The settings for the web server, which is a [dictionary](https://docs.python.org/3/tutorial/datastructures.html#dictionaries) containing the following keys:
   - `host`: The IP address of the web server.
     - Default value: `127.0.0.1`, meaning the web server will be accessible only from the same machine (localhost) and not from the network or the internet.
     - To access the web server from the network or the internet, change it to `0.0.0.0` or the specific IP address of the machine within the private network or the internet.
@@ -31,8 +31,8 @@ To create a configuration file, copy the `config.py.sample` file and rename it t
 - `auto_update`: This setting enables or disables the automatic update feature. If set to `True`, the bot will automatically check for and download updates. If set to `False`, the bot will not check for updates for the MasterCryptoFarmBot (modules will still be updated). If you enable this feature, make sure to run the project with `start_windows.cmd` or `start_linux.sh`, as they will restart the project if it closes due to updates.
 - `auto_update_modules`: This setting enables or disables the automatic update feature for the modules. If set to `True`, the bot will automatically check for and download updates for the modules. If set to `False`, the bot will not check for updates for the modules.
 - `update_check_interval`: The interval in seconds at which the bot checks for updates. The default value is `3600` seconds (1 hour). You can change this value to check for updates more or less frequently.
-- `run_delay`: The delay in seconds before the bot starts running modules. The default value is `60` seconds. You can change this value to start the bot sooner or later after launching it.
-- `display_module_logs_in_console`: This setting enables or disables displaying the module logs in the console. If set to `True`, the logs will be displayed in the console. If set to `False`, the logs will not be displayed in the console.
+- `run_delay`: The delay in seconds before the bot starts running modules. The default value is `60` seconds. You can change this value to start the modules sooner or later after launching MasterCryptoFarm.
+- `display_module_logs_in_console`: This setting enables or disables displaying the module logs in the console. If set to `True`, the logs will be displayed in the console. If set to `False`, the logs will not be displayed in the console, but you can still view logs on modules section of WebPanel.
 
 # 📓 Example Configuration File
 
@@ -45,8 +45,8 @@ config = {
                 "port": 54321,
         },
         "telegram_api": {
-                "api_id": 123456789,
-                "api_hash": "00000ceeaeeeeeeeeeeeaaaaaaaaa",
+                "api_id": 123456789, # Must be integer/number, no " at start and end
+                "api_hash": "00000ceeaeeeeeeeeeeeaaaaaaaaa", # Must be string, don't forget " at start and end
         },
         "auto_update": True,
         "auto_update_modules": True,
