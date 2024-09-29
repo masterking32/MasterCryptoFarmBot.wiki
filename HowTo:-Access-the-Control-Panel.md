@@ -32,6 +32,12 @@ A few things to consider:
 
 🌐 You should then be able to open your web panel from other devices online. For example, if your VPS address is `69.420.13.37` and your port is `3232`, you can access your panel from any of your devices by visiting this address in your browser: `http://69.420.13.37:3232`.
 
+🟡 If you set `0.0.0.0` as the host in `config.py`, you need to open the panel using your server's IP address, such as `http://69.420.13.37:3232`. If your machine has a GUI, you can still access the panel locally without an internet connection using `http://127.0.0.1:3232` in your browser. If your server has only SSH access, you need to open it on another device using your server's public IP `http://69.420.13.37:3232`.
+
+📑 We recommend reading our [Configuration File](https://github.com/masterking32/MasterCryptoFarmBot/wiki/Configuration-File) page to learn more.
+
+✅ You can check [How to open a port](https://github.com/masterking32/MasterCryptoFarmBot/wiki/Configuration-File#%EF%B8%8F-open-firewall-port) for your server.
+
 ## 🔐 Admin Panel Password
 
 🔒 By default, the password is `admin`. You can change it from the control panel after logging in and navigating to the "Panel Settings" page.
