@@ -66,19 +66,13 @@ git clone https://github.com/masterking32/MasterCryptoFarmBot
 cd MasterCryptoFarmBot
 ```
 
-5. **Install the required Python packages**:
+5. **Create a new configuration file**:
 
 ```bash
-pip install -r requirements.txt
+copy config.py.sample config.py
 ```
 
-6. **Create a new configuration file**:
-
-```bash
-cp config.py.sample config.py
-```
-
-7. **Edit the configuration file**:
+6. **Edit the configuration file**:
 
 ```bash
 notepad config.py
