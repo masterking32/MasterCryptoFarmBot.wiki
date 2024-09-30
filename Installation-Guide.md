@@ -85,7 +85,7 @@ notepad config.py
 9. **Run the MasterCryptoFarmBot**:
 
 ```bash
-./start_windows.cmd
+start_windows.cmd
 ```
 
 Alternatively, execute the `start_windows.cmd` file from the File Explorer.
