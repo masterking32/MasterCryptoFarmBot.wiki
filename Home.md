@@ -19,6 +19,13 @@ To get started with the bot, you will need to follow these steps:
 6. 🌟 [Install Bot Modules](https://github.com/masterking32/MasterCryptoFarmBot/wiki/HowTo:-Install-Bot-Modules)
    Steps to install additional modules for extended functionality.
 
+---
+## 📽️ Tutorial Video
+
+For a step-by-step guide on installing and running the MasterCryptoFarmBot project, please watch the following tutorial video:
+
+[![MasterCryptoFarmBot Tutorial](https://raw.githubusercontent.com/masterking32/MasterCryptoFarmBot/refs/heads/main/web/public_html/images/video_thumb.jpg)](https://www.youtube.com/watch?v=XvVcuQfUNog)
+
 ## 📚 Additional Resources
 
 If you are developing a module, you can check the [Module Development Guide](https://github.com/masterking32/MasterCryptoFarmBot/wiki/HowTo:-Developing-a-New-Module)  
