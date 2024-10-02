@@ -12,6 +12,9 @@ You can set up proxies for your accounts, allowing requests to be sent to bot se
 👉 Ideally, if you manage more than 10 accounts, it's recommended not to use the same IP. Consider getting a second server or reliable proxies.
 
 ## 🛠️ Proxy Format / Structure
+
+**✅ We recommend using SOCKS5 proxies. Note that SOCKS5H proxies are not supported.**
+
 The standard format for proxies is as follows:
 ```
 protocol://user:pass@host:port
