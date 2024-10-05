@@ -33,6 +33,7 @@ To create a configuration file, copy the `config.py.sample` file and rename it t
 - `update_check_interval`: The interval in seconds at which the bot checks for updates. The default value is `3600` seconds (1 hour). You can change this value to check for updates more or less frequently.
 - `run_delay`: The delay in seconds before the bot starts running modules. The default value is `60` seconds. You can change this value to start the modules sooner or later after launching MasterCryptoFarm.
 - `display_module_logs_in_console`: This setting enables or disables displaying the module logs in the console. If set to `True`, the logs will be displayed in the console. If set to `False`, the logs will not be displayed in the console, but you can still view logs on the modules section of WebPanel.
+- `auto_setup_accounts`: This setting automates the setup of your Telegram accounts by adding a last name and profile picture. Note that adding a username is mandatory and enabled by default, and it cannot be disabled.
 
 # 📓 Example Configuration File
 
