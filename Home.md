@@ -18,7 +18,8 @@ To get started with the bot, you will need to follow these steps:
    Instructions to obtain and add a free license key.
 6. 🌟 [Install Bot Modules](https://github.com/masterking32/MasterCryptoFarmBot/wiki/HowTo:-Install-Bot-Modules)
    Steps to install additional modules for extended functionality.
-
+7. 💻 [Get VPS with PayPal and Crypto](https://github.com/masterking32/MasterCryptoFarmBot/wiki/Get-VPS-with-Crypto)
+   Learn how to purchase a VPS using PayPal Credit and cryptocurrency.
 ---
 ## 📽️ Tutorial Video
 
