@@ -6,12 +6,13 @@ This software provides a web interface that allows you to install and manage mul
 
 # 💿 Installation Guide
 
-You can install the MasterCryptoFarmBot on Linux, Windows, Android, and macOS.
+You can install the MasterCryptoFarmBot on Linux, Windows, Android, macOS, and Docker.
 
 1. [💻 Windows Installation](#-windows-installation)
 2. [🐧 Linux Installation](#-linux-installation)
 3. [📱 Android Installation](#-android-installation)
 4. [🍎 macOS Installation](#-macos-installation)
+5. [🐋 Docker Installation](#-docker-installation)
 
 # 💻 Windows Installation
 
@@ -19,13 +20,13 @@ To install the MasterCryptoFarmBot on Windows, follow these steps:
 
 ### Step 1: Install Python and Git
 
-1.  Install [Python 3.x](https://www.python.org/downloads/).
+1. Install [Python 3.x](https://www.python.org/downloads/).
 
     - 🟠 During the installation, ensure you check the box labeled "**Add Python to PATH**".
     - 🟡 If you forget to add Python to your Windows PATH during installation, you can do it manually afterward. [**How to add Python to Windows PATH?**](https://www.geeksforgeeks.org/how-to-add-python-to-windows-path/)
     - 🟠 Also, check the box labeled "**Install pip**".
 
-2.  Install [Git](https://git-scm.com/download/win).
+2. Install [Git](https://git-scm.com/download/win).
 
     - 🔵 (Optional) For a graphical user interface (GUI) for Git on Windows, consider installing [TortoiseGit](https://tortoisegit.org/download/). This step is optional.
     - 🟡 After installation, open a **Command Prompt** and type `git --version` to verify the installation. If the command returns a version number, Git has been successfully installed. Otherwise, you need to add Git to your Windows PATH.
@@ -78,11 +79,11 @@ copy config.py.sample config.py
 notepad config.py
 ```
 
-8. Modify the configuration according to your needs:
+7. Modify the configuration according to your needs:
 
 - 🟡 [**MasterCryptoFarmBot Configuration Guide**](https://github.com/masterking32/MasterCryptoFarmBot/wiki/Configuration-File)
 
-9. **Run the MasterCryptoFarmBot**:
+8. **Run the MasterCryptoFarmBot**:
 
 ```bash
 start_windows.cmd
@@ -273,11 +274,11 @@ If you have completed the installation and want to run the bot as a service, you
 
 # 📱 Android Installation
 
-If you want to install the MasterCryptoFarmBot on your Android device, You need to install the Termux app on your Android device. Termux is an Android terminal emulator and Linux environment app that works directly with no rooting or setup required.
+If you want to install the MasterCryptoFarmBot on your Android device, you need to install the Termux app on your Android device. Termux is an Android terminal emulator and Linux environment app that works directly with no rooting or setup required.
 
-### Step 1: Install an Linux Environment on Android
+### Step 1: Install a Linux Environment on Android
 
-There is few ways to install Linux environment on Android, but the most popular way is to install Termux.
+There are a few ways to install a Linux environment on Android, but the most popular way is to install Termux.
 
 #### Download and Install Termux
 
@@ -295,7 +296,7 @@ There are two ways to install Termux on your Android device:
 
    - [**Download Termux from GitHub**](https://github.com/termux/termux-app/releases)
 
-for more information, visit the [**Termux website**](https://termux.dev/en/).
+For more information, visit the [**Termux website**](https://termux.dev/en/).
 
 ### Step 2: Install Git and Nano
 
@@ -374,4 +375,33 @@ Check the following links to learn more about the MasterCryptoFarmBot:
 
 To install the MasterCryptoFarmBot on macOS, follow these steps:
 
-You can run project on macOS using the same steps as Linux. You can follow the [Linux Installation Guide](#-linux-installation) to install the MasterCryptoFarmBot on macOS.
+You can run the project on macOS using the same steps as Linux. You can follow the [Linux Installation Guide](#-linux-installation) to install the MasterCryptoFarmBot on macOS.
+
+# 🐋 Docker Installation
+
+To install the MasterCryptoFarmBot using Docker, follow these steps:
+
+### Step 1: Install Docker
+
+1. **Install Docker**:
+
+   - [**Docker Desktop for Windows**](https://docs.docker.com/docker-for-windows/install/)
+   - [**Docker Desktop for macOS**](https://docs.docker.com/docker-for-mac/install/)
+   - [**Docker Engine for Linux**](https://docs.docker.com/engine/install/)
+
+2. **Download the Docker folder**:
+
+   Download the [**Docker folder**](https://github.com/masterking32/MasterCryptoFarmBot/tree/main/Docker) from the MasterCryptoFarmBot repository.
+
+### Step 2: Set Up the Docker Environment
+
+Create a `.env` file with no name and put it in the Docker folder you just downloaded. Open the `docker-compose.yml` file for instructions on what to add to the `.env` file.
+
+### Step 3: Build and Run the Docker Container
+
+1. **Build the Docker container**:
+
+   ```bash
+   docker-compose build && docker-compose up -d
+   ```
+
